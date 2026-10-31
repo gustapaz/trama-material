@@ -1,0 +1,38 @@
+[
+  {
+    "file": "photos/sand.webp",
+    "author": "Anna Maxelante",
+    "source": "https://www.pexels.com/photo/close-up-of-linen-fabric-8774406/",
+    "license": "https://www.pexels.com/legal-pages/license/",
+    "originalSHA256": "05d0f9b1f93042d57b57077671192d6dcdc930b8adc22ad5c0c21c31f6376baf",
+    "originalSize": [
+      3024,
+      4032
+    ],
+    "changes": "WebP redimensionado. Referência visual com recorte, iluminação e planos CSS; não é uma amostra técnica do material."
+  },
+  {
+    "file": "photos/mist.webp",
+    "author": "Eva Bronzini",
+    "source": "https://www.pexels.com/photo/gray-textile-6485437/",
+    "license": "https://www.pexels.com/legal-pages/license/",
+    "originalSHA256": "9ec9172357ea5a27d0c49bbd0ad83c2c88214287cb2b2e0c21a8688ec67e55b7",
+    "originalSize": [
+      3712,
+      5568
+    ],
+    "changes": "WebP redimensionado. Referência visual com recorte, iluminação e planos CSS; não é uma amostra técnica do material."
+  },
+  {
+    "file": "photos/raw.webp",
+    "author": "Alesia Kozik",
+    "source": "https://www.pexels.com/photo/white-textile-in-close-up-view-7911703/",
+    "license": "https://www.pexels.com/legal-pages/license/",
+    "originalSHA256": "3bd368192d41c3d0f19092e3d55a4a374addb3a40ce82af21126f32ecba9f97e",
+    "originalSize": [
+      3000,
+      4500
+    ],
+    "changes": "WebP redimensionado. Referência visual com recorte, iluminação e planos CSS; não é uma amostra técnica do material."
+  }
+]
